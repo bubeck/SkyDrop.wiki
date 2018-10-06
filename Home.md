@@ -43,7 +43,7 @@
 
 **the middle button is used to confirm selection**
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Disk_pack1.svg/1200px-Disk_pack1.svg.png" align="left" style="width:2.35cm;" />
+<img src="https://cdn0.iconfinder.com/data/icons/social-15/200/mail-icon-128.png" align="left" style="width:2.35cm;" />
 
 <div style="margin-left: 2cm;">
 
@@ -59,6 +59,7 @@
 <img src="images/button-left.png" align="left" style="width:2.35cm;" />
 
 <div style="margin-left: 2cm;">
+
 * **short press** to scroll between home screens to the left, select widget menu if menu bar is pulled up, scroll up in menu, lower value during setting parameter
 
 * **press &amp; hold** to rapid value lowering
@@ -69,6 +70,7 @@
 <img src="images/button-right.png" align="left" style="width:2.35cm;" />
 
 <div style="margin-left: 2cm;">
+
 * **short press** to scroll between home screens to the right, select settings menu if menu bar is pulled up, scroll down in menu, raise value during setting parameter
 * **press &amp; hold** to rapid value raising
 </div>
