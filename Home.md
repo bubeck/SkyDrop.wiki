@@ -1,9 +1,10 @@
+
 <p style="text-align: center;font-size:36pt; font-weight: bold;" >
 
 <img src="images/SkyBean_bean_black.png" style="vertical-align: text-bottom;height:1.5cm;" />SkyDrop user guide
 </p>
 
-<img src="images/skydrop-render-front.png" style="width:70%;display: block; margin-left: auto;margin-right: auto;" />
+<img src="https://gleitschirm-optimal.de/wp-content/uploads/2017/04/Skybean_Skydrop_blue-400x300.jpg" style="width:70%;display: block; margin-left: auto;margin-right: auto;" />
 
 <p style="text-align:right;" >
 **1701**
@@ -42,9 +43,10 @@
 
 **the middle button is used to confirm selection**
 
-<img src="images/button-middle.png" align="left" style="width:2.35cm;" />
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Disk_pack1.svg/1200px-Disk_pack1.svg.png" align="left" style="width:2.35cm;" />
 
 <div style="margin-left: 2cm;">
+
 * **press &amp; hold for 1s** to turn on, pull up menu bar, move to upper level in menu, toggle widget value, start/stop flight stopwatch
 
 * **short press** to confirm selection, list adjustable widgets on home screen, turn off device, if menu bar is pulled up
@@ -418,6 +420,4 @@ website:
 facebook page:
 
 [facebook.com/varioskybean](https://www.facebook.com/varioskybean)
-
-
 
