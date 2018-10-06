@@ -56,7 +56,7 @@
 
 **the left arrow button is used for left move**
 
-<img src="images/button-left.png" align="left" style="width:2.35cm;" />
+<img src="https://cdn0.iconfinder.com/data/icons/social-15/200/mail-icon-128.png" align="left" style="width:2.35cm;" />
 
 <div style="margin-left: 2cm;">
 
@@ -67,7 +67,7 @@
 
 **the right button is used for right move**
 
-<img src="images/button-right.png" align="left" style="width:2.35cm;" />
+<img src="https://cdn0.iconfinder.com/data/icons/social-15/200/mail-icon-128.png" align="left" style="width:2.35cm;" />
 
 <div style="margin-left: 2cm;">
 
